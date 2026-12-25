@@ -7,7 +7,7 @@ Mondivo Player est un lecteur vidéo pour Fire TV Stick, Android TV, téléphone
 1. Installe l'appli **Downloader** (Appstore Amazon, gratuite).
 2. Dans Paramètres > Ma Fire TV > Options pour les développeurs > **Installer des applis inconnues**, active **Downloader**.
    (Si ce menu n'apparaît pas : Paramètres > Ma Fire TV > À propos, puis appuie 7 fois sur le nom de l'appareil.)
-3. Ouvre Downloader, tape cette adresse, puis **Installer** :
+3. Ouvre Downloader, tape le code **3252728** (ou l'adresse ci-dessous), puis **Installer** :
 
    `https://github.com/kriobs/mondivo-cloud/releases/latest/download/mondivo-cloud.apk`
 
