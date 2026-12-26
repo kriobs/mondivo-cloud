@@ -1,0 +1,14 @@
+{
+  "package": "com.mondivo.player.derb",
+  "versionCode": 13,
+  "versionName": "1.1.9",
+  "minSdk": 22,
+  "url": "https://github.com/kriobs/mondivo-cloud/releases/download/v1.1.9/mondivo-cloud.apk",
+  "size": 7437622,
+  "sha256": "af205ca3a0b08742d443679bf729c1fc5a7d1f92ff1d6bd9ed613360c1750950",
+  "notes": {
+    "fr": "Mise à jour proposée au lancement. Menu des dossiers aux couleurs du thème. L'écran reste allumé pendant l'aperçu vidéo. Enregistrement du profil corrigé.",
+    "en": "Updates are now offered at launch. The folder menu follows your theme. The screen stays on during video previews. Profile saving fixed.",
+    "es": "Las actualizaciones se ofrecen al abrir la app. El menú de carpetas sigue tu tema. La pantalla no se apaga durante la vista previa. Guardado del perfil corregido."
+  }
+}
