@@ -1,14 +1,14 @@
 {
   "package": "com.mondivo.player.derb",
-  "versionCode": 13,
-  "versionName": "1.1.9",
+  "versionCode": 14,
+  "versionName": "1.1.10",
   "minSdk": 22,
-  "url": "https://github.com/kriobs/mondivo-cloud/releases/download/v1.1.9/mondivo-cloud.apk",
-  "size": 7437622,
-  "sha256": "af205ca3a0b08742d443679bf729c1fc5a7d1f92ff1d6bd9ed613360c1750950",
+  "url": "https://github.com/kriobs/mondivo-cloud/releases/download/v1.1.10/mondivo-cloud.apk",
+  "size": 9832390,
+  "sha256": "443835d2090622c532aec7460247b2d2466ce882bb52428ba8a6a986456399a8",
   "notes": {
-    "fr": "Mise à jour proposée au lancement. Menu des dossiers aux couleurs du thème. L'écran reste allumé pendant l'aperçu vidéo. Enregistrement du profil corrigé.",
-    "en": "Updates are now offered at launch. The folder menu follows your theme. The screen stays on during video previews. Profile saving fixed.",
-    "es": "Las actualizaciones se ofrecen al abrir la app. El menú de carpetas sigue tu tema. La pantalla no se apaga durante la vista previa. Guardado del perfil corregido."
+    "fr": "Son corrigé : Mondivo lit maintenant Dolby, DTS et MP2 même si l'appareil ne sait pas le faire. Si un son reste illisible, un message l'explique et propose un lecteur externe.",
+    "en": "Sound fix: Mondivo now plays Dolby, DTS and MP2 audio even when your device can't. If a sound still can't be played, a message explains why and offers an external player.",
+    "es": "Sonido corregido: Mondivo ahora reproduce audio Dolby, DTS y MP2 aunque el dispositivo no pueda. Si un sonido no se puede reproducir, un mensaje lo explica y ofrece un reproductor externo."
   }
 }
