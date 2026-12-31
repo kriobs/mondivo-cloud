@@ -1,14 +1,14 @@
 {
   "package": "com.mondivo.player.derb",
-  "versionCode": 14,
-  "versionName": "1.1.10",
+  "versionCode": 15,
+  "versionName": "1.1.11",
   "minSdk": 22,
-  "url": "https://github.com/kriobs/mondivo-cloud/releases/download/v1.1.10/mondivo-cloud.apk",
-  "size": 9832390,
-  "sha256": "443835d2090622c532aec7460247b2d2466ce882bb52428ba8a6a986456399a8",
+  "url": "https://github.com/kriobs/mondivo-cloud/releases/download/v1.1.11/mondivo-cloud.apk",
+  "size": 9832699,
+  "sha256": "e2973e0ec09cbb34b8d579846ae1710df68a853f47c74c369d174b626dbd7c9a",
   "notes": {
-    "fr": "Son corrigé : Mondivo lit maintenant Dolby, DTS et MP2 même si l'appareil ne sait pas le faire. Si un son reste illisible, un message l'explique et propose un lecteur externe.",
-    "en": "Sound fix: Mondivo now plays Dolby, DTS and MP2 audio even when your device can't. If a sound still can't be played, a message explains why and offers an external player.",
-    "es": "Sonido corregido: Mondivo ahora reproduce audio Dolby, DTS y MP2 aunque el dispositivo no pueda. Si un sonido no se puede reproducir, un mensaje lo explica y ofrece un reproductor externo."
+    "fr": "Mise à jour depuis l'appli réparée sur Android 9 et 10 (dont Fire OS 7). En replay, OK affiche d'abord les infos, puis met en pause ; Retour les masque.",
+    "en": "In-app updates fixed on Android 9 and 10 (including Fire OS 7). In replay, OK first shows the info bar, then pauses; Back hides it.",
+    "es": "Actualización desde la app reparada en Android 9 y 10 (incluido Fire OS 7). En las repeticiones, OK muestra la información y luego pausa; Atrás la oculta."
   }
 }
